@@ -84,8 +84,11 @@ export default function Talks() {
                     summary={talk.summary}
                     imgSrc={talk.imgSrc}
                     youtubeURL={talk.youtubeURL}
+                    videoURL={talk.videoURL}
                     slidesURL={talk.slidesURL}
                     githubURL={talk.githubURL}
+                    codeURL={talk.codeURL}
+                    articleURL={talk.articleURL}
                     websiteURL={talk.websiteURL}
                   />
                 </div>
