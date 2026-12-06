@@ -18,7 +18,10 @@ const talksData: Talk[] = [
     title: 'Recursive Self-Improvement on a Budget',
     venue: 'MLOps World North',
     year: 2026,
-    imgSrc: '/static/images/talks/2026-rsi-on-a-budget.webp',
+    imgSrc: [
+      '/static/images/talks/mlops-north-logo.png',
+      '/static/images/talks/2026-rsi-on-a-budget.webp',
+    ],
     slidesURL: '/static/talks/rsi-on-a-budget.pdf',
     summary:
       "Gave a talk in the Recursive Self-Improvement track on where self-improving AI really stands, and what's possible on a small budget: agents that rewrite their own prompts, memory, and tools for a few dollars a run, and small models retrained on their own logs. At every budget, a system only gets better at what you can check.",
@@ -38,7 +41,10 @@ const talksData: Talk[] = [
     title: 'An Overview of Post-training of Large Language Models and Agents',
     venue: 'East Carolina University, Computer Science Seminar',
     year: 2026,
-    imgSrc: '/static/images/talks/2026-ecu-post-training.webp',
+    imgSrc: [
+      '/static/images/talks/ecu-cs-logo.png',
+      '/static/images/talks/2026-ecu-post-training.webp',
+    ],
     videoURL: 'https://cs.ecu.edu/sartipik16/CSseminar/Recordings/MrShekhar16Oct2026.mp4',
     slidesURL: 'https://cs.ecu.edu/sartipik16/CSseminar/Speakers/2026-10-16-Shekhar/Slides.pdf',
     websiteURL: 'https://cs.ecu.edu/sartipik16/CSseminar/',

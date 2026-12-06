@@ -63,13 +63,15 @@ const TalkCard = ({
         </div>
       ) : (
         imgSrc && (
-          <div className="flex w-full items-center justify-evenly p-4 lg:w-2/5">
+          <div className="flex w-full items-center justify-evenly gap-3 p-4 lg:w-2/5">
+            {/* min-w-0 lets side-by-side images (e.g. venue logo + title slide) shrink in
+                proportion to their widths, so they keep equal heights and stay in the column. */}
             {(Array.isArray(imgSrc) ? imgSrc : [imgSrc]).map((src, i) => (
               <Image
                 key={i}
                 alt={`Cover image ${i + 1} for ${title}`}
                 src={src}
-                className="h-full w-auto rounded-md border border-gray-200 object-contain object-center dark:border-gray-700"
+                className="h-auto w-auto min-w-0 shrink rounded-md border border-gray-200 object-contain object-center dark:border-gray-700"
                 width={300}
                 height={200}
                 style={{ maxHeight: '150px' }}
