@@ -30,7 +30,10 @@ const talksData: Talk[] = [
     title: 'Transformer Accounting',
     venue: 'Toronto Machine Learning Systems Group',
     year: 2026,
-    imgSrc: '/static/images/talks/2026-transformer-accounting.webp',
+    imgSrc: [
+      '/static/images/talks/tmlsg-logo.webp',
+      '/static/images/talks/2026-transformer-accounting.webp',
+    ],
     slidesURL:
       'https://docs.google.com/presentation/d/1qZgylvYNTyl4MlsgnPuCY7U-obzz0K3x85SxHDRY9AI/edit?usp=sharing',
     websiteURL: 'https://luma.com/91k6tym8',
@@ -65,7 +68,10 @@ const talksData: Talk[] = [
     title: 'Intro to GPUs and Kernels',
     venue: 'Toronto Machine Learning Systems Group',
     year: 2026,
-    imgSrc: '/static/images/talks/2026-intro-to-kernels.webp',
+    imgSrc: [
+      '/static/images/talks/tmlsg-logo.webp',
+      '/static/images/talks/2026-intro-to-kernels.webp',
+    ],
     slidesURL:
       'https://docs.google.com/presentation/d/1LIZT5MUPKsddKgVCGyPTVvJirAFzaUf2iOYLzvLDvnQ/edit?usp=drivesdk',
     codeURL:
@@ -78,7 +84,7 @@ const talksData: Talk[] = [
     title: 'The State of Automatic Kernel Generation',
     venue: 'Toronto Machine Learning Systems Group',
     year: 2026,
-    imgSrc: '/static/images/talks/2026-kernel-gen.webp',
+    imgSrc: ['/static/images/talks/tmlsg-logo.webp', '/static/images/talks/2026-kernel-gen.webp'],
     slidesURL: '/static/talks/kernel-gen.html',
     websiteURL: 'https://luma.com/oai725c3',
     summary:
