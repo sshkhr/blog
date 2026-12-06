@@ -58,7 +58,10 @@ const talksData: Talk[] = [
     title: 'The State of Post-Training Systems: Async RL and On-Policy Distillation',
     venue: 'ML Systems Roundtable, Georgian × Bay Labs',
     year: 2026,
-    imgSrc: '/static/images/talks/2026-post-training-systems.webp',
+    imgSrc: [
+      '/static/images/talks/georgian-tl-irl-roundtable.webp',
+      '/static/images/talks/2026-post-training-systems.webp',
+    ],
     articleURL: 'https://georgianailab.substack.com/p/the-state-of-post-training-systems',
     websiteURL: 'https://luma.com/tlirl-mlsys-roundtable',
     summary:
